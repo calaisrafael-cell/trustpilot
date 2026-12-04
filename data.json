@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-11-27T23:18:14Z",
-  "total": 2377,
-  "negativas": 1015,
+  "lastUpdated": "2026-12-04T22:24:19Z",
+  "total": 2407,
+  "negativas": 1030,
   "negativasPct": 43,
-  "umaEstrela": 905,
+  "umaEstrela": 916,
   "umaEstrelaPct": 38,
-  "produtoReprovado": 139,
-  "bloqueados": 98,
-  "regularNeg": 752,
-  "reavaliaram": 65,
+  "produtoReprovado": 140,
+  "bloqueados": 99,
+  "regularNeg": 764,
+  "reavaliaram": 67,
   "subiramCinco": 6,
-  "positivas": 1190,
-  "buyerNeg": 380,
-  "creatorNeg": 84,
-  "ambigNeg": 551,
-  "umaEstrelaReav": 51,
+  "positivas": 1204,
+  "buyerNeg": 384,
+  "creatorNeg": 86,
+  "ambigNeg": 560,
+  "umaEstrelaReav": 53,
   "topIdiomaPct": 56,
   "topIdiomaNome": "Espanhol",
-  "cobrancaCount": 58,
+  "cobrancaCount": 61,
   "monthlyData": {
     "labels": [
       "Out/25",
@@ -33,7 +33,8 @@
       "Ago/26",
       "Set/26",
       "Out/26",
-      "Nov/26"
+      "Nov/26",
+      "Dez/26"
     ],
     "datasets": {
       "1": [
@@ -50,7 +51,8 @@
         66,
         67,
         46,
-        56
+        61,
+        6
       ],
       "2": [
         0,
@@ -66,7 +68,8 @@
         13,
         10,
         7,
-        6
+        8,
+        2
       ],
       "3": [
         0,
@@ -82,7 +85,8 @@
         16,
         18,
         13,
-        8
+        8,
+        1
       ],
       "4": [
         0,
@@ -98,7 +102,8 @@
         22,
         22,
         22,
-        10
+        14,
+        2
       ],
       "5": [
         10,
@@ -114,29 +119,34 @@
         109,
         104,
         77,
-        50
+        56,
+        2
       ]
     }
   },
   "motivos": [
     {
       "label": "Reembolso",
-      "value": 304
+      "value": 305
     },
     {
       "label": "Documentação",
-      "value": 105
+      "value": 106
     },
     {
       "label": "Atendimento CX",
-      "value": 95
+      "value": 96
     },
     {
       "label": "Acesso",
-      "value": 81
+      "value": 85
     },
     {
       "label": "Saques/Com.",
+      "value": 62
+    },
+    {
+      "label": "Cobrança não reconhecida",
       "value": 61
     },
     {
@@ -144,16 +154,12 @@
       "value": 60
     },
     {
-      "label": "Cobrança não reconhecida",
-      "value": 58
-    },
-    {
       "label": "Assinatura",
-      "value": 32
+      "value": 33
     },
     {
       "label": "Conta",
-      "value": 27
+      "value": 28
     },
     {
       "label": "Pagamento",
@@ -163,11 +169,11 @@
   "idiomas": [
     {
       "label": "Espanhol",
-      "value": 571
+      "value": 580
     },
     {
       "label": "Inglês",
-      "value": 181
+      "value": 185
     },
     {
       "label": "Alemão",
@@ -183,7 +189,7 @@
     },
     {
       "label": "Francês",
-      "value": 43
+      "value": 45
     },
     {
       "label": "Holandês",
@@ -205,7 +211,7 @@
     },
     {
       "label": "Fraude",
-      "value": 35
+      "value": 36
     },
     {
       "label": "Chargeback",
