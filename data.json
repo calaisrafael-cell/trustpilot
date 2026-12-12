@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-04T22:24:19Z",
-  "total": 2407,
-  "negativas": 1030,
+  "lastUpdated": "2026-12-12T07:31:49Z",
+  "total": 2436,
+  "negativas": 1043,
   "negativasPct": 43,
-  "umaEstrela": 916,
+  "umaEstrela": 928,
   "umaEstrelaPct": 38,
-  "produtoReprovado": 140,
-  "bloqueados": 99,
-  "regularNeg": 764,
+  "produtoReprovado": 141,
+  "bloqueados": 103,
+  "regularNeg": 771,
   "reavaliaram": 67,
   "subiramCinco": 6,
-  "positivas": 1204,
+  "positivas": 1219,
   "buyerNeg": 384,
   "creatorNeg": 86,
-  "ambigNeg": 560,
+  "ambigNeg": 573,
   "umaEstrelaReav": 53,
-  "topIdiomaPct": 56,
+  "topIdiomaPct": 57,
   "topIdiomaNome": "Espanhol",
   "cobrancaCount": 61,
   "monthlyData": {
@@ -52,7 +52,7 @@
         67,
         46,
         61,
-        6
+        18
       ],
       "2": [
         0,
@@ -69,7 +69,7 @@
         10,
         7,
         8,
-        2
+        3
       ],
       "3": [
         0,
@@ -86,7 +86,7 @@
         18,
         13,
         8,
-        1
+        2
       ],
       "4": [
         0,
@@ -103,7 +103,7 @@
         22,
         22,
         14,
-        2
+        3
       ],
       "5": [
         10,
@@ -120,7 +120,7 @@
         104,
         77,
         56,
-        2
+        16
       ]
     }
   },
@@ -131,15 +131,19 @@
     },
     {
       "label": "Documentação",
-      "value": 106
+      "value": 108
     },
     {
       "label": "Atendimento CX",
-      "value": 96
+      "value": 101
     },
     {
       "label": "Acesso",
-      "value": 85
+      "value": 86
+    },
+    {
+      "label": "Bloqueio",
+      "value": 63
     },
     {
       "label": "Saques/Com.",
@@ -148,10 +152,6 @@
     {
       "label": "Cobrança não reconhecida",
       "value": 61
-    },
-    {
-      "label": "Bloqueio",
-      "value": 60
     },
     {
       "label": "Assinatura",
@@ -169,11 +169,11 @@
   "idiomas": [
     {
       "label": "Espanhol",
-      "value": 580
+      "value": 590
     },
     {
       "label": "Inglês",
-      "value": 185
+      "value": 188
     },
     {
       "label": "Alemão",
@@ -207,11 +207,11 @@
   "bloqueioTypes": [
     {
       "label": "ToS Grave",
-      "value": 44
+      "value": 45
     },
     {
       "label": "Fraude",
-      "value": 36
+      "value": 37
     },
     {
       "label": "Chargeback",
@@ -222,15 +222,15 @@
       "value": 5
     },
     {
+      "label": "Outros",
+      "value": 3
+    },
+    {
       "label": "Fraude+Link",
       "value": 2
     },
     {
       "label": "Fraude+CB",
-      "value": 1
-    },
-    {
-      "label": "Outros",
       "value": 1
     },
     {
