@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-12T07:31:49Z",
-  "total": 2436,
-  "negativas": 1043,
+  "lastUpdated": "2026-12-18T19:35:52Z",
+  "total": 2470,
+  "negativas": 1060,
   "negativasPct": 43,
-  "umaEstrela": 928,
+  "umaEstrela": 942,
   "umaEstrelaPct": 38,
-  "produtoReprovado": 141,
-  "bloqueados": 103,
-  "regularNeg": 771,
-  "reavaliaram": 67,
+  "produtoReprovado": 145,
+  "bloqueados": 104,
+  "regularNeg": 787,
+  "reavaliaram": 68,
   "subiramCinco": 6,
-  "positivas": 1219,
-  "buyerNeg": 384,
-  "creatorNeg": 86,
-  "ambigNeg": 573,
-  "umaEstrelaReav": 53,
+  "positivas": 1233,
+  "buyerNeg": 387,
+  "creatorNeg": 87,
+  "ambigNeg": 586,
+  "umaEstrelaReav": 54,
   "topIdiomaPct": 57,
   "topIdiomaNome": "Espanhol",
   "cobrancaCount": 61,
@@ -52,7 +52,7 @@
         67,
         46,
         61,
-        18
+        32
       ],
       "2": [
         0,
@@ -69,7 +69,7 @@
         10,
         7,
         8,
-        3
+        6
       ],
       "3": [
         0,
@@ -86,7 +86,7 @@
         18,
         13,
         8,
-        2
+        5
       ],
       "4": [
         0,
@@ -103,7 +103,7 @@
         22,
         22,
         14,
-        3
+        8
       ],
       "5": [
         10,
@@ -120,34 +120,34 @@
         104,
         77,
         56,
-        16
+        25
       ]
     }
   },
   "motivos": [
     {
       "label": "Reembolso",
-      "value": 305
+      "value": 308
     },
     {
       "label": "Documentação",
-      "value": 108
+      "value": 113
     },
     {
       "label": "Atendimento CX",
-      "value": 101
+      "value": 103
     },
     {
       "label": "Acesso",
-      "value": 86
+      "value": 89
     },
     {
       "label": "Bloqueio",
-      "value": 63
+      "value": 64
     },
     {
       "label": "Saques/Com.",
-      "value": 62
+      "value": 63
     },
     {
       "label": "Cobrança não reconhecida",
@@ -159,7 +159,7 @@
     },
     {
       "label": "Conta",
-      "value": 28
+      "value": 30
     },
     {
       "label": "Pagamento",
@@ -169,15 +169,15 @@
   "idiomas": [
     {
       "label": "Espanhol",
-      "value": 590
+      "value": 601
     },
     {
       "label": "Inglês",
-      "value": 188
+      "value": 192
     },
     {
       "label": "Alemão",
-      "value": 89
+      "value": 91
     },
     {
       "label": "Italiano",
@@ -211,7 +211,7 @@
     },
     {
       "label": "Fraude",
-      "value": 37
+      "value": 38
     },
     {
       "label": "Chargeback",
