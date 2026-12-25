@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-18T19:35:52Z",
-  "total": 2470,
-  "negativas": 1060,
+  "lastUpdated": "2026-12-25T20:27:42Z",
+  "total": 2489,
+  "negativas": 1070,
   "negativasPct": 43,
-  "umaEstrela": 942,
+  "umaEstrela": 952,
   "umaEstrelaPct": 38,
-  "produtoReprovado": 145,
+  "produtoReprovado": 147,
   "bloqueados": 104,
-  "regularNeg": 787,
-  "reavaliaram": 68,
+  "regularNeg": 797,
+  "reavaliaram": 69,
   "subiramCinco": 6,
-  "positivas": 1233,
-  "buyerNeg": 387,
+  "positivas": 1242,
+  "buyerNeg": 393,
   "creatorNeg": 87,
-  "ambigNeg": 586,
+  "ambigNeg": 590,
   "umaEstrelaReav": 54,
-  "topIdiomaPct": 57,
+  "topIdiomaPct": 56,
   "topIdiomaNome": "Espanhol",
   "cobrancaCount": 61,
   "monthlyData": {
@@ -52,7 +52,7 @@
         67,
         46,
         61,
-        32
+        42
       ],
       "2": [
         0,
@@ -103,7 +103,7 @@
         22,
         22,
         14,
-        8
+        9
       ],
       "5": [
         10,
@@ -120,14 +120,14 @@
         104,
         77,
         56,
-        25
+        33
       ]
     }
   },
   "motivos": [
     {
       "label": "Reembolso",
-      "value": 308
+      "value": 313
     },
     {
       "label": "Documentação",
@@ -139,7 +139,7 @@
     },
     {
       "label": "Acesso",
-      "value": 89
+      "value": 92
     },
     {
       "label": "Bloqueio",
@@ -169,23 +169,23 @@
   "idiomas": [
     {
       "label": "Espanhol",
-      "value": 601
+      "value": 604
     },
     {
       "label": "Inglês",
-      "value": 192
+      "value": 195
     },
     {
       "label": "Alemão",
-      "value": 91
+      "value": 92
     },
     {
       "label": "Italiano",
-      "value": 64
+      "value": 66
     },
     {
       "label": "Português",
-      "value": 58
+      "value": 59
     },
     {
       "label": "Francês",
